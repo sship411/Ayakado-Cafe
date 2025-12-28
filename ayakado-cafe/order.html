@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Order Online | AYAKADO CAFE</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="wa-float"
+     href="https://wa.me/818045559494?text=Hello%20AYAKADO%20CAFE%20%E2%98%95%EF%B8%8F%20I%20want%20to%20place%20an%20order."
+     target="_blank" rel="noopener">
+    WhatsApp
+  </a>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-label="AK logo">
+        <svg viewBox="0 0 64 64" width="42" height="42" role="img" aria-hidden="true">
+          <circle cx="32" cy="32" r="30"></circle>
+          <text x="32" y="40" text-anchor="middle">AK</text>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-name">AYAKADO CAFE</div>
+        <div class="brand-tag">Online Ordering</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="./index.html">Home</a>
+      <a class="btn" href="#cart">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Order Online</h1>
+        <p class="muted">Add items to cart, then send your order via WhatsApp or Email.</p>
+      </div>
+
+      <div class="order-grid">
+        <section class="card">
+          <h2>Menu Items</h2>
+
+          <div class="order-category">
+            <h3>Breakfast</h3>
+            <div class="items" id="breakfastItems"></div>
+          </div>
+
+          <div class="order-category">
+            <h3>Lunch</h3>
+            <div class="items" id="lunchItems"></div>
+          </div>
+
+          <div class="order-category">
+            <h3>Dinner</h3>
+            <div class="items" id="dinnerItems"></div>
+          </div>
+
+          <div class="order-category">
+            <h3>Drinks</h3>
+            <div class="items" id="drinkItems"></div>
+          </div>
+        </section>
+
+        <aside class="card" id="cart">
+          <h2>Your Cart</h2>
+          <div id="cartList" class="cart-list muted">No items yet.</div>
+
+          <div class="cart-total">
+            <span>Total</span>
+            <span id="cartTotal">¥0</span>
+          </div>
+
+          <hr class="sep" />
+
+          <h3>Customer Info</h3>
+          <form id="orderForm">
+            <label>
+              Name
+              <input type="text" id="custName" placeholder="Your name" required />
+            </label>
+
+            <label>
+              Phone
+              <input type="tel" id="custPhone" placeholder="e.g. 080-4555-9494" required />
+            </label>
+
+            <label>
+              Notes
+              <textarea id="custNotes" placeholder="Allergies / pickup time / special request"></textarea>
+            </label>
+
+            <div class="actions">
+              <button type="button" class="btn" id="clearCart">Clear Cart</button>
+              <button type="submit" class="btn primary">Create Order Message</button>
+            </div>
+          </form>
+
+          <div id="orderLinks" class="order-links hidden">
+            <p><b>Send your order:</b></p>
+            <a id="sendWA" class="btn" target="_blank" rel="noopener">Send via WhatsApp</a>
+            <a id="sendEmail" class="btn ghost">Send via Email</a>
+            <p class="muted small">
+              WhatsApp: 08045559494 • Email: neyoayaka@gmail.com
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title">AYAKADO CAFE</div>
+        <div class="muted">© <span id="year"></span> AYAKADO CAFE</div>
+      </div>
+      <div class="footer-links">
+        <a href="tel:08045559494">Call</a>
+        <a href="mailto:neyoayaka@gmail.com">Gmail</a>
+        <a href="./index.html">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

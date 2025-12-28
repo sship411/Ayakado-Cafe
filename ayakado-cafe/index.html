@@ -1,0 +1,212 @@
+ index.html
+  order.html
+  styles.css
+  app.js
+  images/
+    cafe.jpg   (cafe.jpg)
+Put your real background photo inside images/ and name it cafe.jpg (recommended).
+
+2) index.html (one-page website)
+html
+Copy code
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AYAKADO CAFE</title>
+  <meta name="description" content="AYAKADO CAFE - Breakfast, Lunch, Dinner, Drinks. Online ordering available." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="wa-float"
+     href="https://wa.me/818045559494?text=Hello%20AYAKADO%20CAFE%20%E2%98%95%EF%B8%8F%20I%20want%20to%20order%20or%20ask%20a%20question."
+     target="_blank" rel="noopener">
+    WhatsApp
+  </a>
+
+  <!-- Top Nav -->
+  <header class="topbar">
+    <div class="brand">
+      <!-- Simple AK logo (SVG) -->
+      <div class="logo" aria-label="AK logo">
+        <svg viewBox="0 0 64 64" width="42" height="42" role="img" aria-hidden="true">
+          <circle cx="32" cy="32" r="30"></circle>
+          <text x="32" y="40" text-anchor="middle">AK</text>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-name">AYAKADO CAFE</div>
+        <div class="brand-tag">Cozy • International • Friendly</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a class="btn" href="./order.html">Order Online</a>
+    </nav>
+  </header>
+
+  <!-- Hero with background image -->
+  <main>
+    <section class="hero" aria-label="Cafe hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>AYAKADO CAFE</h1>
+        <p>
+          A warm cafe where Japanese people, Black people, and foreigners can relax together —
+          good food, good drinks, good vibes.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="./order.html">Order Online</a>
+          <a class="btn ghost" href="#menu">View Menu</a>
+        </div>
+
+        <div class="contact-strip">
+          <a href="tel:08045559494">📞 080-4555-9494</a>
+          <a href="mailto:neyoayaka@gmail.com">✉️ neyoayaka@gmail.com</a>
+        </div>
+
+        <p class="note">
+          Background image: replace <b>images/cafe.jpg</b> with your photo showing Japanese + Black + foreigners inside the cafe.
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>About AYAKADO CAFE</h2>
+          <p>
+            AYAKADO CAFE is a simple, welcoming space for everyone—locals and international guests.
+            Come for breakfast, lunch, dinner, or drinks, and enjoy a calm atmosphere.
+          </p>
+          <ul class="bullets">
+            <li>Breakfast / Lunch / Dinner / Drinks</li>
+            <li>Egusi & Fufu available for Lunch and Dinner</li>
+            <li>Easy online ordering</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Quick Contact</h3>
+          <p><b>Phone:</b> <a href="tel:08045559494">080-4555-9494</a></p>
+          <p><b>Email:</b> <a href="mailto:neyoayaka@gmail.com">neyoayaka@gmail.com</a></p>
+          <p class="muted">WhatsApp button is on the bottom-right corner.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Menu</h2>
+          <p>Real categories: Breakfast / Lunch / Dinner / Drinks</p>
+        </div>
+
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>Breakfast</h3>
+            <ul>
+              <li><span>Tamago Sando</span><span>¥650</span></li>
+              <li><span>Avocado Toast</span><span>¥800</span></li>
+              <li><span>French Toast</span><span>¥900</span></li>
+              <li><span>Morning Set (Coffee + Toast)</span><span>¥700</span></li>
+            </ul>
+          </div>
+
+          <div class="menu-card">
+            <h3>Lunch</h3>
+            <ul>
+              <li><span>Egusi Soup + Fufu</span><span>¥1,450</span></li>
+              <li><span>Chicken Teriyaki Plate</span><span>¥1,200</span></li>
+              <li><span>Veggie Curry Rice</span><span>¥1,100</span></li>
+              <li><span>Daily Pasta</span><span>¥1,150</span></li>
+            </ul>
+          </div>
+
+          <div class="menu-card">
+            <h3>Dinner</h3>
+            <ul>
+              <li><span>Egusi Soup + Fufu</span><span>¥1,650</span></li>
+              <li><span>Grilled Chicken & Salad</span><span>¥1,500</span></li>
+              <li><span>Beef Stew + Bread</span><span>¥1,600</span></li>
+              <li><span>Seasonal Soup & Plate</span><span>¥1,400</span></li>
+            </ul>
+          </div>
+
+          <div class="menu-card">
+            <h3>Drinks</h3>
+            <ul>
+              <li><span>House Coffee</span><span>¥450</span></li>
+              <li><span>Cafe Latte</span><span>¥550</span></li>
+              <li><span>Matcha Latte</span><span>¥650</span></li>
+              <li><span>Iced Tea</span><span>¥450</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="center">
+          <a class="btn primary" href="./order.html">Order Online</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit (Map + Address) -->
+    <section id="visit" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Visit Us</h2>
+          <p><b>Address:</b><br />
+            273-0043<br />
+            千葉県船橋市行田町49-14<br />
+            ロイヤルシャトー 303号室
+          </p>
+          <p><b>Phone:</b> <a href="tel:08045559494">080-4555-9494</a></p>
+          <p><b>Email:</b> <a href="mailto:neyoayaka@gmail.com">neyoayaka@gmail.com</a></p>
+
+          <div class="visit-actions">
+            <a class="btn" target="_blank" rel="noopener"
+               href="https://www.google.com/maps?q=273-0043%20%E5%8D%83%E8%91%89%E7%9C%8C%E8%88%B9%E6%A9%8B%E5%B8%82%E8%A1%8C%E7%94%B0%E7%94%BA49-14%20%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%88%E3%83%BC%20303%E5%8F%B7%E5%AE%A4">
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card" aria-label="Google Map">
+          <iframe
+            title="AYAKADO CAFE location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=273-0043%20%E5%8D%83%E8%91%89%E7%9C%8C%E8%88%B9%E6%A9%8B%E5%B8%82%E8%A1%8C%E7%94%B0%E7%94%BA49-14%20%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%88%E3%83%BC%20303%E5%8F%B7%E5%AE%A4&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-title">AYAKADO CAFE</div>
+          <div class="muted">© <span id="year"></span> AYAKADO CAFE</div>
+        </div>
+        <div class="footer-links">
+          <a href="tel:08045559494">Call</a>
+          <a href="mailto:neyoayaka@gmail.com">Gmail</a>
+          <a href="./order.html">Order Online</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
